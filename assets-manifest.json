@@ -1,0 +1,184 @@
+{
+  "$schema": "https://testingcf.jsdelivr.net/gh/Nuroverm/st-galgame-engine@v1.3.1/schemas/assets-manifest.schema.json",
+  "schemaVersion": 1,
+  "mediaBindingVersion": "serena-moss-emotica-mvp-20261225-r1",
+  "assetBaseUrl": "https://testingcf.jsdelivr.net/gh/guyygj/serena-moss-emotica-assets@630184b6ed3d731f8e6e4127840b52073aea172a",
+  "defaultBackdropId": "east_port_night",
+  "defaultBackdrop": "backdrops/east_port_night.webp",
+  "backdrops": [
+    {
+      "id": "east_port_night",
+      "name": "东港区防波堤·夜间废墟",
+      "file": "backdrops/east_port_night.webp",
+      "keywords": [
+        "东港区",
+        "东港",
+        "防波堤",
+        "夜间废墟",
+        "east_port_night"
+      ],
+      "atmosphere": "sea"
+    },
+    {
+      "id": "workshop_14",
+      "name": "14号地下秘密工坊·整备台",
+      "file": "backdrops/workshop_14.webp",
+      "keywords": [
+        "14号地下",
+        "14号",
+        "秘密工坊",
+        "地下工坊",
+        "整备台",
+        "整备室",
+        "workshop_14"
+      ],
+      "atmosphere": "indoor"
+    },
+    {
+      "id": "safehouse_night",
+      "name": "高空安全屋·暖暗卧室",
+      "file": "backdrops/safehouse_night.webp",
+      "keywords": [
+        "高空安全屋",
+        "双人安全屋",
+        "安全屋",
+        "秘密公寓",
+        "卧室",
+        "safehouse_night"
+      ],
+      "atmosphere": "indoor"
+    },
+    {
+      "id": "subspace_battle",
+      "name": "亚空间结界·浮空战场",
+      "file": "backdrops/subspace_battle.webp",
+      "keywords": [
+        "亚空间结界",
+        "亚空间",
+        "封闭结界",
+        "浮空战场",
+        "subspace_battle"
+      ],
+      "atmosphere": "none"
+    }
+  ],
+  "characterGroups": [
+    {
+      "label": "主要角色",
+      "names": [
+        "赛蕾娜",
+        "星野凛"
+      ]
+    }
+  ],
+  "outfitItems": [
+    {
+      "key": "dawn",
+      "label": "赛蕾娜·初曦银纱"
+    },
+    {
+      "key": "civilian",
+      "label": "星野凛·人间体执勤服"
+    }
+  ],
+  "avatarColors": {
+    "赛蕾娜": "#ff4f88",
+    "星野凛": "#5a8dee"
+  },
+  "circleTags": {
+    "赛蕾娜": "星冕战姬",
+    "星野凛": "长官直属"
+  },
+  "presetCharacters": {
+    "赛蕾娜": {
+      "color": "#ff4f88",
+      "sprite": "sprites/serena/dawn/neutral.png",
+      "emotionSprites": {
+        "neutral": "sprites/serena/dawn/neutral.png",
+        "joy": "sprites/serena/dawn/joy.png",
+        "amusement": "sprites/serena/dawn/amusement.png",
+        "pride": "sprites/serena/dawn/pride.png",
+        "embarrassment": "sprites/serena/dawn/embarrassment.png",
+        "desire": "sprites/serena/dawn/desire.png",
+        "anger": "sprites/serena/dawn/anger.png",
+        "surprise": "sprites/serena/dawn/surprise.png",
+        "fear": "sprites/serena/dawn/fear.png",
+        "sadness": "sprites/serena/dawn/sadness.png"
+      },
+      "offsetX": 0,
+      "offsetY": 0,
+      "heightCm": 180,
+      "spriteScale": 1.037,
+      "videoScale": 1.064,
+      "scale": 1.064,
+      "outfits": {
+        "dawn": {
+          "sprite": "sprites/serena/dawn/neutral.png",
+          "emotionSprites": {
+            "neutral": "sprites/serena/dawn/neutral.png",
+            "joy": "sprites/serena/dawn/joy.png",
+            "amusement": "sprites/serena/dawn/amusement.png",
+            "pride": "sprites/serena/dawn/pride.png",
+            "embarrassment": "sprites/serena/dawn/embarrassment.png",
+            "desire": "sprites/serena/dawn/desire.png",
+            "anger": "sprites/serena/dawn/anger.png",
+            "surprise": "sprites/serena/dawn/surprise.png",
+            "fear": "sprites/serena/dawn/fear.png",
+            "sadness": "sprites/serena/dawn/sadness.png"
+          },
+          "offsetX": 0,
+          "offsetY": 0,
+          "heightCm": 180,
+          "spriteScale": 1.037,
+          "videoScale": 1.064,
+          "scale": 1.064
+        }
+      }
+    },
+    "星野凛": {
+      "color": "#5a8dee",
+      "sprite": "sprites/rin/civilian/neutral.png",
+      "emotionSprites": {
+        "neutral": "sprites/rin/civilian/neutral.png",
+        "joy": "sprites/rin/civilian/joy.png",
+        "amusement": "sprites/rin/civilian/amusement.png",
+        "pride": "sprites/rin/civilian/pride.png",
+        "embarrassment": "sprites/rin/civilian/embarrassment.png",
+        "desire": "sprites/rin/civilian/desire.png",
+        "anger": "sprites/rin/civilian/anger.png",
+        "surprise": "sprites/rin/civilian/surprise.png",
+        "fear": "sprites/rin/civilian/fear.png",
+        "sadness": "sprites/rin/civilian/sadness.png"
+      },
+      "offsetX": 0,
+      "offsetY": 0,
+      "heightCm": 167,
+      "spriteScale": 0.973,
+      "videoScale": 0.987,
+      "scale": 0.987,
+      "outfits": {
+        "civilian": {
+          "sprite": "sprites/rin/civilian/neutral.png",
+          "emotionSprites": {
+            "neutral": "sprites/rin/civilian/neutral.png",
+            "joy": "sprites/rin/civilian/joy.png",
+            "amusement": "sprites/rin/civilian/amusement.png",
+            "pride": "sprites/rin/civilian/pride.png",
+            "embarrassment": "sprites/rin/civilian/embarrassment.png",
+            "desire": "sprites/rin/civilian/desire.png",
+            "anger": "sprites/rin/civilian/anger.png",
+            "surprise": "sprites/rin/civilian/surprise.png",
+            "fear": "sprites/rin/civilian/fear.png",
+            "sadness": "sprites/rin/civilian/sadness.png"
+          },
+          "offsetX": 0,
+          "offsetY": 0,
+          "heightCm": 167,
+          "spriteScale": 0.973,
+          "videoScale": 0.987,
+          "scale": 0.987
+        }
+      }
+    }
+  }
+}
