@@ -2,7 +2,7 @@
   "$schema": "https://testingcf.jsdelivr.net/gh/Nuroverm/st-galgame-engine@v1.3.1/schemas/assets-manifest.schema.json",
   "schemaVersion": 1,
   "mediaBindingVersion": "serena-moss-emotica-mvp-20261225-r1",
-  "assetBaseUrl": "https://testingcf.jsdelivr.net/gh/guyygj/serena-moss-emotica-assets@630184b6ed3d731f8e6e4127840b52073aea172a",
+  "assetBaseUrl": "https://testingcf.jsdelivr.net/gh/guyygj/serena-moss-emotica-assets@630184b6ed3d731f8e6e4127840b52073aea172a/assets",
   "defaultBackdropId": "east_port_night",
   "defaultBackdrop": "backdrops/east_port_night.webp",
   "backdrops": [
